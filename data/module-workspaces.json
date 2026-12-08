@@ -1,0 +1,735 @@
+{
+  "accounting": {
+    "title": "Accounting",
+    "shortcuts": [
+      [
+        "Sales Invoice",
+        "0 Overdue"
+      ],
+      [
+        "Purchase Invoice",
+        "0 Unpaid"
+      ],
+      [
+        "Payment Entry",
+        "0 Draft"
+      ],
+      [
+        "Journal Entry",
+        "0 Draft"
+      ]
+    ],
+    "groups": {
+      "Accounting": [
+        "Chart of Accounts",
+        "Company",
+        "Journal Entry",
+        "Payment Entry"
+      ],
+      "Receivables": [
+        "Sales Invoice",
+        "Customer",
+        "Payment Request",
+        "Accounts Receivable"
+      ],
+      "Payables": [
+        "Purchase Invoice",
+        "Supplier",
+        "Payment Entry",
+        "Accounts Payable"
+      ],
+      "Key Reports": [
+        "General Ledger",
+        "Trial Balance",
+        "Balance Sheet",
+        "Profit and Loss Statement"
+      ]
+    }
+  },
+  "buying": {
+    "title": "Buying",
+    "shortcuts": [
+      [
+        "Supplier",
+        "Service Providers"
+      ],
+      [
+        "Request for Quotation",
+        "Sourcing"
+      ],
+      [
+        "Purchase Order",
+        "Active"
+      ],
+      [
+        "Purchase Analytics",
+        "Report"
+      ]
+    ],
+    "groups": {
+      "Procurement Categories": [
+        "External Data and Services",
+        "Technical Services",
+        "Software and Infrastructure",
+        "Professional Services"
+      ],
+      "Procurement Management": [
+        "Supplier",
+        "Request for Quotation",
+        "Supplier Quotation",
+        "Purchase Order",
+        "Purchase Invoice",
+        "Payment Entry"
+      ],
+      "Key Reports": [
+        "Purchase Analytics",
+        "Procurement Tracker"
+      ]
+    }
+  },
+  "selling": {
+    "title": "Selling",
+    "shortcuts": [
+      [
+        "Customer",
+        "0 Active"
+      ],
+      [
+        "Quotation",
+        "0 Open"
+      ],
+      [
+        "Sales Order",
+        "0 To Deliver"
+      ],
+      [
+        "Sales Analytics",
+        "Report"
+      ]
+    ],
+    "groups": {
+      "Selling": [
+        "Quotation",
+        "Sales Order",
+        "Delivery Note",
+        "Sales Invoice"
+      ],
+      "Customers & Contacts": [
+        "Customer",
+        "Customer Group",
+        "Contact",
+        "Address"
+      ],
+      "Items & Pricing": [
+        "Item",
+        "Item Price",
+        "Price List",
+        "Pricing Rule"
+      ],
+      "Key Reports": [
+        "Sales Analytics",
+        "Sales Order Analysis",
+        "Gross Profit",
+        "Customer Ledger Summary"
+      ]
+    }
+  },
+  "stock": {
+    "title": "Stock",
+    "shortcuts": [
+      [
+        "Item",
+        "0 Enabled"
+      ],
+      [
+        "Warehouse",
+        "0"
+      ],
+      [
+        "Stock Entry",
+        "0 Draft"
+      ],
+      [
+        "Stock Ledger",
+        "Report"
+      ]
+    ],
+    "groups": {
+      "Stock": [
+        "Stock Entry",
+        "Delivery Note",
+        "Purchase Receipt",
+        "Stock Reconciliation"
+      ],
+      "Items and Pricing": [
+        "Item",
+        "Item Group",
+        "Item Price",
+        "Price List"
+      ],
+      "Warehouse": [
+        "Warehouse",
+        "Warehouse Type",
+        "Putaway Rule"
+      ],
+      "Key Reports": [
+        "Stock Ledger",
+        "Stock Balance",
+        "Stock Ageing",
+        "Item Shortage Report"
+      ]
+    }
+  },
+  "assets": {
+    "title": "Assets",
+    "shortcuts": [
+      [
+        "Asset",
+        "0 Active"
+      ],
+      [
+        "Asset Movement",
+        "0 Draft"
+      ],
+      [
+        "Asset Repair",
+        "0 Open"
+      ],
+      [
+        "Asset Depreciation Ledger",
+        "Report"
+      ]
+    ],
+    "groups": {
+      "Assets": [
+        "Asset",
+        "Asset Category",
+        "Asset Movement",
+        "Asset Repair"
+      ],
+      "Maintenance": [
+        "Asset Maintenance",
+        "Asset Maintenance Log"
+      ],
+      "Key Reports": [
+        "Asset Depreciation Ledger",
+        "Asset Register",
+        "Fixed Asset Register"
+      ]
+    }
+  },
+  "manufacturing": {
+    "title": "Manufacturing",
+    "shortcuts": [
+      [
+        "BOM",
+        "0 Active"
+      ],
+      [
+        "Work Order",
+        "0 Open"
+      ],
+      [
+        "Job Card",
+        "0 Open"
+      ],
+      [
+        "Production Analytics",
+        "Report"
+      ]
+    ],
+    "groups": {
+      "Production": [
+        "Production Plan",
+        "Work Order",
+        "Job Card",
+        "Stock Entry"
+      ],
+      "Bill of Materials": [
+        "BOM",
+        "BOM Update Tool",
+        "Item"
+      ],
+      "Settings": [
+        "Manufacturing Settings",
+        "Workstation",
+        "Operation"
+      ],
+      "Key Reports": [
+        "Production Analytics",
+        "Work Order Summary",
+        "BOM Stock Report"
+      ]
+    }
+  },
+  "quality": {
+    "title": "Quality",
+    "shortcuts": [
+      [
+        "Quality Inspection",
+        "0 Pending"
+      ],
+      [
+        "Quality Goal",
+        "0"
+      ],
+      [
+        "Quality Review",
+        "0"
+      ],
+      [
+        "Quality Feedback",
+        "0"
+      ]
+    ],
+    "groups": {
+      "Quality": [
+        "Quality Inspection",
+        "Quality Goal",
+        "Quality Procedure",
+        "Quality Review"
+      ],
+      "Meetings": [
+        "Quality Meeting",
+        "Quality Action",
+        "Quality Feedback"
+      ],
+      "Key Reports": [
+        "Quality Inspection Summary",
+        "Quality Goal Status"
+      ]
+    }
+  },
+  "projects": {
+    "title": "Projects",
+    "shortcuts": [
+      [
+        "Project",
+        "0 Open"
+      ],
+      [
+        "Task",
+        "0 Open"
+      ],
+      [
+        "Timesheet",
+        "0 Draft"
+      ],
+      [
+        "Project Billing Summary",
+        "Report"
+      ]
+    ],
+    "groups": {
+      "Projects": [
+        "Project",
+        "Task",
+        "Project Template",
+        "Project Type"
+      ],
+      "Time": [
+        "Timesheet",
+        "Activity Type",
+        "Activity Cost"
+      ],
+      "Key Reports": [
+        "Project Billing Summary",
+        "Project Profitability",
+        "Delayed Tasks Summary"
+      ]
+    }
+  },
+  "support": {
+    "title": "Support",
+    "shortcuts": [
+      [
+        "Issue",
+        "0 Open"
+      ],
+      [
+        "Warranty Claim",
+        "0 Open"
+      ],
+      [
+        "Maintenance Visit",
+        "0"
+      ],
+      [
+        "Support Analytics",
+        "Report"
+      ]
+    ],
+    "groups": {
+      "Support": [
+        "Issue",
+        "Warranty Claim",
+        "Service Level Agreement",
+        "Maintenance Visit"
+      ],
+      "Settings": [
+        "Support Settings",
+        "Issue Type",
+        "Service Day"
+      ],
+      "Key Reports": [
+        "Support Analytics",
+        "Issue Summary",
+        "First Response Time for Issues"
+      ]
+    }
+  },
+  "users": {
+    "title": "Users",
+    "shortcuts": [
+      [
+        "User",
+        "1 Enabled"
+      ],
+      [
+        "Role",
+        "0"
+      ],
+      [
+        "Role Profile",
+        "0"
+      ],
+      [
+        "Permission Manager",
+        "Open"
+      ]
+    ],
+    "groups": {
+      "Users": [
+        "User",
+        "Role",
+        "Role Profile",
+        "Module Profile"
+      ],
+      "Permissions": [
+        "Role Permission Manager",
+        "User Permission",
+        "Custom DocPerm"
+      ],
+      "Sessions": [
+        "User Session",
+        "Activity Log",
+        "Access Log"
+      ]
+    }
+  },
+  "website": {
+    "title": "Website",
+    "shortcuts": [
+      [
+        "Web Page",
+        "0 Published"
+      ],
+      [
+        "Blog Post",
+        "0 Published"
+      ],
+      [
+        "Web Form",
+        "0"
+      ],
+      [
+        "Website Settings",
+        "Open"
+      ]
+    ],
+    "groups": {
+      "Website": [
+        "Web Page",
+        "Blog Post",
+        "Blog Category",
+        "Web Form"
+      ],
+      "Portal": [
+        "Portal Menu Item",
+        "Website Sidebar",
+        "Website Route Meta"
+      ],
+      "Settings": [
+        "Website Settings",
+        "Website Theme",
+        "Web Page View"
+      ],
+      "Key Reports": [
+        "Website Analytics",
+        "Web Page Views"
+      ]
+    }
+  },
+  "loans": {
+    "title": "Loans",
+    "shortcuts": [
+      [
+        "Loan Product",
+        "5 Enabled"
+      ],
+      [
+        "Loan Application",
+        "1 Open"
+      ],
+      [
+        "Loan",
+        "1 Sanctioned"
+      ],
+      [
+        "Loan Repayment",
+        "1 Draft"
+      ]
+    ],
+    "groups": {
+      "Loans": [
+        "Loan Product",
+        "Loan Application",
+        "Loan",
+        "Loan Disbursement"
+      ],
+      "Repayment": [
+        "Loan Repayment",
+        "Loan Interest Accrual",
+        "Loan Repayment Schedule"
+      ],
+      "Restructure": [
+        "Loan Restructure",
+        "Loan Write Off",
+        "Loan Security Assignment"
+      ],
+      "Key Reports": [
+        "Loan Repayment and Closure",
+        "Loan Interest Report",
+        "Loan Outstanding Report"
+      ]
+    }
+  },
+  "crm": {
+    "title": "CRM",
+    "shortcuts": [
+      [
+        "Lead",
+        "3 Open"
+      ],
+      [
+        "Opportunity",
+        "0 Open"
+      ],
+      [
+        "Customer",
+        "0 Active"
+      ],
+      [
+        "Sales Funnel",
+        "Report"
+      ]
+    ],
+    "groups": {
+      "CRM": [
+        "Lead",
+        "Opportunity",
+        "Customer",
+        "Contact",
+        "Address"
+      ],
+      "Campaign": [
+        "Campaign",
+        "Email Campaign",
+        "Newsletter"
+      ],
+      "Key Reports": [
+        "Sales Funnel",
+        "Lead Details",
+        "Inactive Customers"
+      ]
+    }
+  },
+  "tools": {
+    "title": "Tools",
+    "shortcuts": [
+      [
+        "Data Import",
+        "Open"
+      ],
+      [
+        "Customize Form",
+        "Open"
+      ],
+      [
+        "Role Permission Manager",
+        "Open"
+      ],
+      [
+        "System Console",
+        "Open"
+      ]
+    ],
+    "groups": {
+      "Data": [
+        "Data Import",
+        "Data Export",
+        "Data Import Log"
+      ],
+      "Customization": [
+        "Customize Form",
+        "Custom Field",
+        "Client Script",
+        "Server Script"
+      ],
+      "Administration": [
+        "Role Permission Manager",
+        "Scheduled Job Type",
+        "System Console",
+        "Error Log"
+      ]
+    }
+  },
+  "erpnext-settings": {
+    "title": "ERPNext Settings",
+    "shortcuts": [
+      [
+        "Accounts Settings",
+        "Open"
+      ],
+      [
+        "Selling Settings",
+        "Open"
+      ],
+      [
+        "Buying Settings",
+        "Open"
+      ],
+      [
+        "Stock Settings",
+        "Open"
+      ]
+    ],
+    "groups": {
+      "Settings": [
+        "Accounts Settings",
+        "Selling Settings",
+        "Buying Settings",
+        "Stock Settings",
+        "Manufacturing Settings"
+      ],
+      "Master": [
+        "Company",
+        "Global Defaults",
+        "System Settings",
+        "Naming Series"
+      ]
+    }
+  },
+  "integrations": {
+    "title": "Integrations",
+    "shortcuts": [
+      [
+        "Connected App",
+        "0"
+      ],
+      [
+        "OAuth Client",
+        "0"
+      ],
+      [
+        "Webhook",
+        "0"
+      ],
+      [
+        "Social Login Key",
+        "0"
+      ]
+    ],
+    "groups": {
+      "Integrations": [
+        "Connected App",
+        "OAuth Client",
+        "OAuth Provider Settings",
+        "Webhook"
+      ],
+      "Authentication": [
+        "Social Login Key",
+        "LDAP Settings",
+        "Dropbox Settings"
+      ]
+    }
+  },
+  "erpnext-integrations": {
+    "title": "ERPNext Integrations",
+    "shortcuts": [
+      [
+        "Shopify Setting",
+        "Open"
+      ],
+      [
+        "WooCommerce Settings",
+        "Open"
+      ],
+      [
+        "Plaid Settings",
+        "Open"
+      ],
+      [
+        "Amazon MWS Settings",
+        "Open"
+      ]
+    ],
+    "groups": {
+      "Commerce": [
+        "Shopify Setting",
+        "WooCommerce Settings",
+        "Amazon MWS Settings"
+      ],
+      "Banking": [
+        "Plaid Settings",
+        "Bank Integration Settings"
+      ],
+      "Tax": [
+        "TaxJar Settings",
+        "E Invoice Settings"
+      ]
+    }
+  },
+  "build": {
+    "title": "Build",
+    "shortcuts": [
+      [
+        "DocType",
+        "0 Custom"
+      ],
+      [
+        "Workspace",
+        "0"
+      ],
+      [
+        "Client Script",
+        "0"
+      ],
+      [
+        "Server Script",
+        "0"
+      ]
+    ],
+    "groups": {
+      "Build": [
+        "DocType",
+        "Workspace",
+        "Report",
+        "Dashboard"
+      ],
+      "Customization": [
+        "Customize Form",
+        "Custom Field",
+        "Property Setter",
+        "Client Script",
+        "Server Script"
+      ],
+      "Automation": [
+        "Workflow",
+        "Assignment Rule",
+        "Notification",
+        "Auto Repeat"
+      ]
+    }
+  }
+}

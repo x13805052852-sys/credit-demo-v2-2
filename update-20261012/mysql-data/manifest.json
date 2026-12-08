@@ -1,0 +1,85 @@
+{
+  "database": "credit_demo_v12",
+  "source": "data/workflow.sqlite / records",
+  "exported_at": "2026-10-12T07:55:09",
+  "record_count": 56,
+  "record_counts_by_kind": {
+    "case": 1,
+    "lead": 1,
+    "legacy": 1,
+    "midloan": 1,
+    "midloan-history": 5,
+    "postloan": 5,
+    "postloan_knowledge": 3,
+    "qualification": 9,
+    "run": 17,
+    "ticket": 13
+  },
+  "attachments": [
+    {
+      "path": "026e57ff07924745a829515f7345e216.txt",
+      "bytes": 487,
+      "sha256": "fe686dc394453b02d5ff553cd47062cc9bee126c0a54099cbc8ea475696ed34a"
+    },
+    {
+      "path": "03ae61b2a4bf4076b2cb890c68c5c17c.txt",
+      "bytes": 541,
+      "sha256": "435b9e498edaaaa46f55cff856af82dfe8728bc6754fdca3768f14ea0a3e35be"
+    },
+    {
+      "path": "05ef6d5c875a483fb0a77f65a25cbea8.txt",
+      "bytes": 372,
+      "sha256": "76416de1c43afdbe47cd8e368a193cdc8582f9f173f5c748d2d0dad902694555"
+    },
+    {
+      "path": "14d34667a7424b83afec7aea4b938f56.txt",
+      "bytes": 541,
+      "sha256": "435b9e498edaaaa46f55cff856af82dfe8728bc6754fdca3768f14ea0a3e35be"
+    },
+    {
+      "path": "1a655f22ae9c4308b625c635f7417bb3.txt",
+      "bytes": 487,
+      "sha256": "fe686dc394453b02d5ff553cd47062cc9bee126c0a54099cbc8ea475696ed34a"
+    },
+    {
+      "path": "2ae71348d9814a8aa12b410817b03173.txt",
+      "bytes": 372,
+      "sha256": "76416de1c43afdbe47cd8e368a193cdc8582f9f173f5c748d2d0dad902694555"
+    },
+    {
+      "path": "3a0c36683c36458b870dedfd540ccb59.txt",
+      "bytes": 487,
+      "sha256": "fe686dc394453b02d5ff553cd47062cc9bee126c0a54099cbc8ea475696ed34a"
+    },
+    {
+      "path": "52ad6495bac74f6dbb80d4285f55962c.txt",
+      "bytes": 541,
+      "sha256": "435b9e498edaaaa46f55cff856af82dfe8728bc6754fdca3768f14ea0a3e35be"
+    },
+    {
+      "path": "5faf4dd7ab0a44eaa1d65c14e52cb205.txt",
+      "bytes": 487,
+      "sha256": "fe686dc394453b02d5ff553cd47062cc9bee126c0a54099cbc8ea475696ed34a"
+    },
+    {
+      "path": "64aebbe6768f49ab8403bfd108131ce3.txt",
+      "bytes": 487,
+      "sha256": "fe686dc394453b02d5ff553cd47062cc9bee126c0a54099cbc8ea475696ed34a"
+    },
+    {
+      "path": "946421ac51b14e46adc9f0927c56edb6.txt",
+      "bytes": 487,
+      "sha256": "fe686dc394453b02d5ff553cd47062cc9bee126c0a54099cbc8ea475696ed34a"
+    },
+    {
+      "path": "9a7a27e4e8744341bb7e80c963a448b6.csv",
+      "bytes": 424,
+      "sha256": "47aefb021e81f946f53b2413a1d68d4a577fd1094b1f8c31ebae7650680d3caa"
+    },
+    {
+      "path": "f97bb9467bad42869dde27f7747ced84.txt",
+      "bytes": 372,
+      "sha256": "76416de1c43afdbe47cd8e368a193cdc8582f9f173f5c748d2d0dad902694555"
+    }
+  ]
+}

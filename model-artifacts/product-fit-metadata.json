@@ -1,0 +1,15 @@
+{
+  "version": "preloan-product-fit-synthetic-1",
+  "data_kind": "synthetic",
+  "train_rows": 4800,
+  "test_rows": 1200,
+  "heldout_auc": 0.6607,
+  "label": "合成偏好样本；不是实际客户选择率或审批通过率",
+  "features": [
+    "demand",
+    "income_headroom",
+    "repayment_headroom",
+    "document_coverage",
+    "relative_rate"
+  ]
+}

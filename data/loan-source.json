@@ -1,0 +1,431 @@
+{
+  "loan": {
+    "name": "LOAN-89994E06",
+    "application": "ACC-LOAP-20260928-91F524",
+    "customer": "陈晨",
+    "product": "稳薪信用贷",
+    "amount": 80000.0,
+    "months": 24.0,
+    "rate": 8.8,
+    "status": "已放款",
+    "schedule": [
+      {
+        "period": 1,
+        "principal": 3060.77,
+        "interest": 586.67,
+        "payment": 3647.44,
+        "balance": 76939.23,
+        "status": "待还款"
+      },
+      {
+        "period": 2,
+        "principal": 3083.22,
+        "interest": 564.22,
+        "payment": 3647.44,
+        "balance": 73856.01,
+        "status": "待还款"
+      },
+      {
+        "period": 3,
+        "principal": 3105.83,
+        "interest": 541.61,
+        "payment": 3647.44,
+        "balance": 70750.18,
+        "status": "待还款"
+      },
+      {
+        "period": 4,
+        "principal": 3128.61,
+        "interest": 518.83,
+        "payment": 3647.44,
+        "balance": 67621.57,
+        "status": "待还款"
+      },
+      {
+        "period": 5,
+        "principal": 3151.55,
+        "interest": 495.89,
+        "payment": 3647.44,
+        "balance": 64470.02,
+        "status": "待还款"
+      },
+      {
+        "period": 6,
+        "principal": 3174.66,
+        "interest": 472.78,
+        "payment": 3647.44,
+        "balance": 61295.36,
+        "status": "待还款"
+      },
+      {
+        "period": 7,
+        "principal": 3197.94,
+        "interest": 449.5,
+        "payment": 3647.44,
+        "balance": 58097.42,
+        "status": "待还款"
+      },
+      {
+        "period": 8,
+        "principal": 3221.39,
+        "interest": 426.05,
+        "payment": 3647.44,
+        "balance": 54876.03,
+        "status": "待还款"
+      },
+      {
+        "period": 9,
+        "principal": 3245.02,
+        "interest": 402.42,
+        "payment": 3647.44,
+        "balance": 51631.01,
+        "status": "待还款"
+      },
+      {
+        "period": 10,
+        "principal": 3268.81,
+        "interest": 378.63,
+        "payment": 3647.44,
+        "balance": 48362.2,
+        "status": "待还款"
+      },
+      {
+        "period": 11,
+        "principal": 3292.78,
+        "interest": 354.66,
+        "payment": 3647.44,
+        "balance": 45069.42,
+        "status": "待还款"
+      },
+      {
+        "period": 12,
+        "principal": 3316.93,
+        "interest": 330.51,
+        "payment": 3647.44,
+        "balance": 41752.49,
+        "status": "待还款"
+      },
+      {
+        "period": 13,
+        "principal": 3341.26,
+        "interest": 306.18,
+        "payment": 3647.44,
+        "balance": 38411.23,
+        "status": "待还款"
+      },
+      {
+        "period": 14,
+        "principal": 3365.76,
+        "interest": 281.68,
+        "payment": 3647.44,
+        "balance": 35045.47,
+        "status": "待还款"
+      },
+      {
+        "period": 15,
+        "principal": 3390.44,
+        "interest": 257.0,
+        "payment": 3647.44,
+        "balance": 31655.03,
+        "status": "待还款"
+      },
+      {
+        "period": 16,
+        "principal": 3415.3,
+        "interest": 232.14,
+        "payment": 3647.44,
+        "balance": 28239.73,
+        "status": "待还款"
+      },
+      {
+        "period": 17,
+        "principal": 3440.35,
+        "interest": 207.09,
+        "payment": 3647.44,
+        "balance": 24799.38,
+        "status": "待还款"
+      },
+      {
+        "period": 18,
+        "principal": 3465.58,
+        "interest": 181.86,
+        "payment": 3647.44,
+        "balance": 21333.8,
+        "status": "待还款"
+      },
+      {
+        "period": 19,
+        "principal": 3490.99,
+        "interest": 156.45,
+        "payment": 3647.44,
+        "balance": 17842.81,
+        "status": "待还款"
+      },
+      {
+        "period": 20,
+        "principal": 3516.59,
+        "interest": 130.85,
+        "payment": 3647.44,
+        "balance": 14326.22,
+        "status": "待还款"
+      },
+      {
+        "period": 21,
+        "principal": 3542.38,
+        "interest": 105.06,
+        "payment": 3647.44,
+        "balance": 10783.84,
+        "status": "待还款"
+      },
+      {
+        "period": 22,
+        "principal": 3568.36,
+        "interest": 79.08,
+        "payment": 3647.44,
+        "balance": 7215.48,
+        "status": "待还款"
+      },
+      {
+        "period": 23,
+        "principal": 3594.53,
+        "interest": 52.91,
+        "payment": 3647.44,
+        "balance": 3620.95,
+        "status": "待还款"
+      },
+      {
+        "period": 24,
+        "principal": 3620.95,
+        "interest": 26.55,
+        "payment": 3647.5,
+        "balance": 0.0,
+        "status": "待还款"
+      }
+    ],
+    "time": "2026-10-09T15:33:47"
+  },
+  "application": "ACC-LOAP-20260928-91F524",
+  "terms": {
+    "name": "TERMS-31097176",
+    "application": "ACC-LOAP-20260928-91F524",
+    "customer": "陈晨",
+    "product": "稳薪信用贷",
+    "amount": 80000.0,
+    "amount_option": "policy",
+    "amount_reason": "",
+    "months": 24.0,
+    "rate": 8.8,
+    "payment": 3647.44,
+    "note": "1",
+    "time": "2026-10-09T15:32:58"
+  },
+  "score": {
+    "total": 78,
+    "grade": "复核区间",
+    "factors": [],
+    "monthly_income": 15000.0,
+    "payment": 3647.4426628277224,
+    "dti": 40.98295108551815,
+    "missing": [],
+    "events": [
+      {
+        "title": "读取申请工单",
+        "detail": "ACC-LOAP-20260928-91F524；输入版本 6；客户 陈晨"
+      },
+      {
+        "title": "校验并衍生模型输入",
+        "detail": "年收入 180,000 元；综合偿债比例 (2,500.00+3,647.44)÷15,000.00=40.98%；申请金额/年收入=0.4444"
+      },
+      {
+        "title": "加载 hscredit 模型",
+        "detail": "模型 hscredit-synthetic-scorecard-2；hscredit 0.1.2；训练数据：合成样本"
+      },
+      {
+        "title": "年收入：分箱与 WOE",
+        "detail": "输入 180000 → 分箱 [157218.2164, 220378.6377) → WOE -0.03462 → log-odds 贡献 -0.01563"
+      },
+      {
+        "title": "综合偿债比例：分箱与 WOE",
+        "detail": "输入 0.40983 → 分箱 [0.3486, 0.5174) → WOE -0.15271 → log-odds 贡献 -0.20062"
+      },
+      {
+        "title": "信用历史：分箱与 WOE",
+        "detail": "输入 6 → 分箱 [5, 10) → WOE +0.32694 → log-odds 贡献 +0.43470"
+      },
+      {
+        "title": "历史违约次数：分箱与 WOE",
+        "detail": "输入 0 → 分箱 [-inf, 0.5) → WOE -0.43913 → log-odds 贡献 -0.54686"
+      },
+      {
+        "title": "申请金额/年收入：分箱与 WOE",
+        "detail": "输入 0.44444 → 分箱 [0.3066, 0.5891) → WOE -0.43899 → log-odds 贡献 -0.56244"
+      },
+      {
+        "title": "执行逻辑回归预测",
+        "detail": "模型预测值 0.097857；仅为合成样本标签的演示输出"
+      },
+      {
+        "title": "换算与保存结果",
+        "detail": "hscredit 演示评分 704/850；策略用指数 78/100；模型版本及输入版本已留存"
+      }
+    ],
+    "revision": 6,
+    "time": "2026-10-09T15:31:55",
+    "out_of_range": [],
+    "model_score": 704,
+    "demo_risk_probability": 0.097857,
+    "intercept": -1.33041,
+    "trace": [
+      {
+        "field": "annual_income",
+        "label": "年收入",
+        "input": 180000.0,
+        "bin": "[157218.2164, 220378.6377)",
+        "woe": -0.03462,
+        "log_odds_contribution": -0.01563
+      },
+      {
+        "field": "debt_ratio",
+        "label": "综合偿债比例",
+        "input": 0.40983,
+        "bin": "[0.3486, 0.5174)",
+        "woe": -0.15271,
+        "log_odds_contribution": -0.20062
+      },
+      {
+        "field": "credit_years",
+        "label": "信用历史",
+        "input": 6.0,
+        "bin": "[5, 10)",
+        "woe": 0.32694,
+        "log_odds_contribution": 0.4347
+      },
+      {
+        "field": "prior_default",
+        "label": "历史违约次数",
+        "input": 0.0,
+        "bin": "[-inf, 0.5)",
+        "woe": -0.43913,
+        "log_odds_contribution": -0.54686
+      },
+      {
+        "field": "loan_to_income",
+        "label": "申请金额/年收入",
+        "input": 0.44444,
+        "bin": "[0.3066, 0.5891)",
+        "woe": -0.43899,
+        "log_odds_contribution": -0.56244
+      }
+    ],
+    "model_version": "hscredit-synthetic-scorecard-2",
+    "hscredit_version": "0.1.2",
+    "data_kind": "synthetic",
+    "label": "合成样本标签；不是实际客户逾期率或审批通过率"
+  },
+  "decision": {
+    "outcome": "人工复核",
+    "reason": "模型评分换算的策略用指数 78，进入人工复核",
+    "cap": 80000,
+    "minimum": 20000,
+    "rate": 8.8,
+    "months": 24.0,
+    "events": [
+      {
+        "title": "读取有效评分",
+        "detail": "hscredit 模型 704/850；策略用指数 78/100；输入版本6"
+      },
+      {
+        "title": "客户类型",
+        "detail": "符合：salaried / salaried"
+      },
+      {
+        "title": "贷款用途",
+        "detail": "符合：装修 / 消费、装修、教育、医疗"
+      },
+      {
+        "title": "申请期限",
+        "detail": "符合：24个月 / [6, 36]"
+      },
+      {
+        "title": "收入准入",
+        "detail": "符合：180000元 / ≥120000元"
+      },
+      {
+        "title": "工作经营年限",
+        "detail": "符合：5年 / ≥1年"
+      },
+      {
+        "title": "信用历史",
+        "detail": "符合：6年 / [1, 99]"
+      },
+      {
+        "title": "违约限制",
+        "detail": "符合：0次 / ≤0次"
+      },
+      {
+        "title": "测算可支持额度",
+        "detail": "可承担月供=max(0, 15000.00 × 45% − 2500.00)=4250.00元；等额本息反推后与申请额、产品上限取最小并向下取整100元：80,000元"
+      },
+      {
+        "title": "形成决策",
+        "detail": "人工复核：模型评分换算的策略用指数 78，进入人工复核"
+      }
+    ],
+    "hard_fail": false,
+    "revision": 6,
+    "confirmed": true,
+    "time": "2026-10-09T15:32:37",
+    "amount_options": [
+      {
+        "code": "policy",
+        "label": "策略可支持额度",
+        "amount": 80000,
+        "available": true,
+        "explanation": "按产品上限、申请金额和偿债能力测算的可支持额度"
+      },
+      {
+        "code": "requested",
+        "label": "客户申请额度",
+        "amount": 80000.0,
+        "available": true,
+        "explanation": "仅在申请额度处于本次可支持范围内时可选"
+      },
+      {
+        "code": "conservative",
+        "label": "审慎额度",
+        "amount": 64000,
+        "available": true,
+        "explanation": "本次可支持额度的80%，向下取整至百元，仅供人工比较"
+      },
+      {
+        "code": "manual",
+        "label": "人工调整",
+        "amount": null,
+        "available": true,
+        "explanation": "审批人员填写额度及调整原因，仍须符合本次额度上下限"
+      }
+    ],
+    "adjustments": [
+      {
+        "option": "policy",
+        "label": "策略可支持额度",
+        "amount": 80000.0,
+        "note": "",
+        "time": "2026-10-09T15:32:45",
+        "revision": 6,
+        "previous_option": null,
+        "previous_amount": null
+      }
+    ],
+    "amount_selection": {
+      "option": "policy",
+      "label": "策略可支持额度",
+      "amount": 80000.0,
+      "note": "",
+      "time": "2026-10-09T15:32:45",
+      "revision": 6
+    },
+    "note": "1"
+  },
+  "demo_scenario": "NORMAL"
+}

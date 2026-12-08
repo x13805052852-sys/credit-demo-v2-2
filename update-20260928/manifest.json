@@ -1,0 +1,222 @@
+[
+  {
+    "file": "standalone/data/attachments/026e57ff07924745a829515f7345e216.txt",
+    "bytes": 487,
+    "sha256": "fe686dc394453b02d5ff553cd47062cc9bee126c0a54099cbc8ea475696ed34a"
+  },
+  {
+    "file": "standalone/data/attachments/03ae61b2a4bf4076b2cb890c68c5c17c.txt",
+    "bytes": 541,
+    "sha256": "435b9e498edaaaa46f55cff856af82dfe8728bc6754fdca3768f14ea0a3e35be"
+  },
+  {
+    "file": "standalone/data/attachments/05ef6d5c875a483fb0a77f65a25cbea8.txt",
+    "bytes": 372,
+    "sha256": "76416de1c43afdbe47cd8e368a193cdc8582f9f173f5c748d2d0dad902694555"
+  },
+  {
+    "file": "standalone/data/attachments/14d34667a7424b83afec7aea4b938f56.txt",
+    "bytes": 541,
+    "sha256": "435b9e498edaaaa46f55cff856af82dfe8728bc6754fdca3768f14ea0a3e35be"
+  },
+  {
+    "file": "standalone/data/attachments/1a655f22ae9c4308b625c635f7417bb3.txt",
+    "bytes": 487,
+    "sha256": "fe686dc394453b02d5ff553cd47062cc9bee126c0a54099cbc8ea475696ed34a"
+  },
+  {
+    "file": "standalone/data/attachments/2ae71348d9814a8aa12b410817b03173.txt",
+    "bytes": 372,
+    "sha256": "76416de1c43afdbe47cd8e368a193cdc8582f9f173f5c748d2d0dad902694555"
+  },
+  {
+    "file": "standalone/data/attachments/3a0c36683c36458b870dedfd540ccb59.txt",
+    "bytes": 487,
+    "sha256": "fe686dc394453b02d5ff553cd47062cc9bee126c0a54099cbc8ea475696ed34a"
+  },
+  {
+    "file": "standalone/data/attachments/52ad6495bac74f6dbb80d4285f55962c.txt",
+    "bytes": 541,
+    "sha256": "435b9e498edaaaa46f55cff856af82dfe8728bc6754fdca3768f14ea0a3e35be"
+  },
+  {
+    "file": "standalone/data/attachments/5faf4dd7ab0a44eaa1d65c14e52cb205.txt",
+    "bytes": 487,
+    "sha256": "fe686dc394453b02d5ff553cd47062cc9bee126c0a54099cbc8ea475696ed34a"
+  },
+  {
+    "file": "standalone/data/attachments/64aebbe6768f49ab8403bfd108131ce3.txt",
+    "bytes": 487,
+    "sha256": "fe686dc394453b02d5ff553cd47062cc9bee126c0a54099cbc8ea475696ed34a"
+  },
+  {
+    "file": "standalone/data/attachments/946421ac51b14e46adc9f0927c56edb6.txt",
+    "bytes": 487,
+    "sha256": "fe686dc394453b02d5ff553cd47062cc9bee126c0a54099cbc8ea475696ed34a"
+  },
+  {
+    "file": "standalone/data/attachments/9a7a27e4e8744341bb7e80c963a448b6.csv",
+    "bytes": 424,
+    "sha256": "47aefb021e81f946f53b2413a1d68d4a577fd1094b1f8c31ebae7650680d3caa"
+  },
+  {
+    "file": "standalone/data/attachments/f97bb9467bad42869dde27f7747ced84.txt",
+    "bytes": 372,
+    "sha256": "76416de1c43afdbe47cd8e368a193cdc8582f9f173f5c748d2d0dad902694555"
+  },
+  {
+    "file": "standalone/data/workflow.sqlite",
+    "bytes": 282624,
+    "sha256": "eee78a697394bdf26f5eea8d14eb7f8de4c348b4f5b40ae65b9ad69f64ab8147"
+  },
+  {
+    "file": "standalone/persistence.py",
+    "bytes": 353,
+    "sha256": "57c2c86afeca62600cb70351a02c415cdbd4dbb421b382309c69c84b59183c49"
+  },
+  {
+    "file": "standalone/requirements.txt",
+    "bytes": 110,
+    "sha256": "18530afe85b43ef3cdd705b4900bad495d130c405568cfeff695aef0a5d37d66"
+  },
+  {
+    "file": "standalone/server.py",
+    "bytes": 6057,
+    "sha256": "eaddf149e466db144bca6b663cc6c6c1ce4a89848ce31d19cc3561c2532c44a3"
+  },
+  {
+    "file": "standalone/start-windows.ps1",
+    "bytes": 260,
+    "sha256": "75f36660f10104f6f531412a960773b1449db2dc747d0c8815f1abfb9aadac1c"
+  },
+  {
+    "file": "standalone/start.sh",
+    "bytes": 249,
+    "sha256": "c210c652342ea7e60d20dff4745ce6c5623a8701cb654e56d5d592e1d7441c17"
+  },
+  {
+    "file": "standalone/static/app.js",
+    "bytes": 143225,
+    "sha256": "7adc14e15358cc189b835b79f906e9999f5a538691560b9b619e1dcf69d06cc5"
+  },
+  {
+    "file": "standalone/static/assets/erpnext/dist/css/erpnext.bundle.I6EH7HAC.css",
+    "bytes": 45902,
+    "sha256": "6e48881ddd48566a7b8a7dd8408708337db3480bc12a68e8e04395d0579b99d1"
+  },
+  {
+    "file": "standalone/static/assets/frappe/dist/css/desk.bundle.HM76D7G7.css",
+    "bytes": 599739,
+    "sha256": "8e9482652d6ffcd00ab34e9963a159fbfe98c41d8eb9e9b9e6574e600a35ee4d"
+  },
+  {
+    "file": "standalone/static/assets/frappe/dist/css/report.bundle.TBKCNMHK.css",
+    "bytes": 5923,
+    "sha256": "335fdc832134e4fe2ebeab6cde95390da338440627feb8a9bcab5e05d4ec9edf"
+  },
+  {
+    "file": "standalone/static/blocks.js",
+    "bytes": 90236,
+    "sha256": "18105c7d8849c6b98a5c037a5cb19e1f2859ffee9f08ccf76fee8ebf2cb10c85"
+  },
+  {
+    "file": "standalone/static/index.html",
+    "bytes": 1124,
+    "sha256": "39d3ea49281f697e1827e340a6e3a71360822c4a6fb601c44673c5edfe01024d"
+  },
+  {
+    "file": "standalone/static/midloan.css",
+    "bytes": 16484,
+    "sha256": "2c8c5188069ff90a93fcc62684ae5b61e2967743ba81a633c530a878328567f6"
+  },
+  {
+    "file": "standalone/static/modules.css",
+    "bytes": 1964,
+    "sha256": "e8616a295b0b554ef51f9864cb4844f0af698ce6feb113651fced761d0187406"
+  },
+  {
+    "file": "standalone/static/operational-product.css",
+    "bytes": 10278,
+    "sha256": "d8625f6ad5db5432c5a38bd6a985b31bd4bdd37082d07e1f431eeaf3f2c673af"
+  },
+  {
+    "file": "standalone/static/postloan.css",
+    "bytes": 11838,
+    "sha256": "e64ab59ac28577ab282979998f647097c60123ec29d8aa963b8f3ed84c9c4433"
+  },
+  {
+    "file": "standalone/static/preloan.css",
+    "bytes": 2778,
+    "sha256": "2d3a130c8de86ec6384fd3759768d32cf44b3bc6b3a84b1f0e459da33c51b9b5"
+  },
+  {
+    "file": "standalone/static/preloan.js",
+    "bytes": 11170,
+    "sha256": "7858c9378ad0f80f76edd6a58de05540942ae1b184ff00a4f6723da53af0c3ea"
+  },
+  {
+    "file": "standalone/static/samples/bank-statement-demo.csv",
+    "bytes": 424,
+    "sha256": "47aefb021e81f946f53b2413a1d68d4a577fd1094b1f8c31ebae7650680d3caa"
+  },
+  {
+    "file": "standalone/static/shell.css",
+    "bytes": 11005,
+    "sha256": "152a46f0a7a8e79f82fb9182f534de9cd0b6b065060cb0ae7f7e70811a16f3f7"
+  },
+  {
+    "file": "standalone/static/workflow.css",
+    "bytes": 14450,
+    "sha256": "c667b4d0e49509b02d1318b493f27e24ab94617e933b87fd65374675ea36b318"
+  },
+  {
+    "file": "standalone/static/workflow.js",
+    "bytes": 20865,
+    "sha256": "5c25a34277638bc61326a367d480f634df49ba7c289e37aabea327beddcb06e9"
+  },
+  {
+    "file": "standalone/test_preloan.py",
+    "bytes": 3390,
+    "sha256": "dd6dd62852fcb4d6b2444ecec8b288f113de0840c5564172b9333938a2650f2a"
+  },
+  {
+    "file": "standalone/test_workflow.py",
+    "bytes": 4272,
+    "sha256": "4b27e3b075bdbb072b2833a9308259255492aa575bd5c0b268187269a678e148"
+  },
+  {
+    "file": "standalone/workflow.py",
+    "bytes": 29048,
+    "sha256": "53a503595880ba911b197701e3f168a8b7de8d13379ce6d558958cb8053470d5"
+  },
+  {
+    "file": "update_preloan.py",
+    "bytes": 2207,
+    "sha256": "260ee6447323639e876dcf9d4061f233b11d30f248defbe66b97988af345bab7"
+  },
+  {
+    "file": "演示上传材料/01-收入工作证明-演示.txt",
+    "bytes": 487,
+    "sha256": "fe686dc394453b02d5ff553cd47062cc9bee126c0a54099cbc8ea475696ed34a"
+  },
+  {
+    "file": "演示上传材料/02-用途材料-演示.txt",
+    "bytes": 541,
+    "sha256": "435b9e498edaaaa46f55cff856af82dfe8728bc6754fdca3768f14ea0a3e35be"
+  },
+  {
+    "file": "演示上传材料/03-身份证明-演示.txt",
+    "bytes": 372,
+    "sha256": "76416de1c43afdbe47cd8e368a193cdc8582f9f173f5c748d2d0dad902694555"
+  },
+  {
+    "file": "演示上传材料/使用说明.txt",
+    "bytes": 541,
+    "sha256": "768c2853bdb04f8a557e689fd2000808165e62fb160537ee072ed9c32fb93679"
+  },
+  {
+    "file": "部署说明.md",
+    "bytes": 3018,
+    "sha256": "3e2255f0ee3e28c5e331d06facafae65d5b85638d03e306deb2dcd788f4552b4"
+  }
+]

@@ -1,0 +1,17 @@
+{
+  "model_version": "hscredit-synthetic-scorecard-2",
+  "data_kind": "synthetic",
+  "hscredit_version": "0.1.2",
+  "features": [
+    "annual_income",
+    "debt_ratio",
+    "credit_years",
+    "prior_default",
+    "loan_to_income"
+  ],
+  "train_rows": 4000,
+  "test_rows": 1000,
+  "heldout_auc": 0.8476,
+  "label": "合成样本标签；不是实际客户逾期率或审批通过率",
+  "estimator": "hscredit ScoreCard"
+}

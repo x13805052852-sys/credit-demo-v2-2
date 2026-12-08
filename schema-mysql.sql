@@ -1,0 +1,18 @@
+CREATE DATABASE IF NOT EXISTS credit_demo
+  CHARACTER SET utf8mb4
+  COLLATE utf8mb4_unicode_ci;
+
+CREATE USER IF NOT EXISTS 'credit_demo'@'%' IDENTIFIED BY 'change-this-password';
+GRANT SELECT, INSERT, UPDATE, DELETE, CREATE, ALTER, INDEX
+  ON credit_demo.* TO 'credit_demo'@'%';
+FLUSH PRIVILEGES;
+
+USE credit_demo;
+
+CREATE TABLE IF NOT EXISTS credit_demo_state (
+  state_key VARCHAR(64) NOT NULL,
+  payload LONGTEXT NOT NULL,
+  updated_at TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP,
+  PRIMARY KEY (state_key)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+

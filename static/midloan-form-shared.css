@@ -1,0 +1,14 @@
+/* These form rules were shared with the original workflow pages. */
+.wf-fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:19px 15px}
+.wf-fields label{min-width:0}
+.wf-fields input,.wf-fields select{width:100%;border:1px solid #ccc;background:#fff;padding:10px;color:#222;outline:none}
+.wf-fields input:focus,.wf-fields select:focus{border-color:#222}
+.wf-fields input:disabled,.wf-fields select:disabled{background:#f5f5f5;color:#666}
+.wf-consent{display:flex;gap:10px;align-items:flex-start;margin:22px 0 12px;line-height:1.7}
+.wf-consent input{margin-top:5px;accent-color:#222}
+.wf-error{background:#f1f1f1;border-left:3px solid #222;padding:14px 18px;line-height:1.7;margin:15px 0;white-space:pre-line}
+.ml-intake-import{border-top:1px solid #ddd;margin-top:22px;padding-top:16px}
+.ml-intake-import p{font-size:12px;color:#666}
+.ml-intake-import .ml-actions{align-items:end}
+.ml-intake-import input[type=file]{max-width:420px}
+@media(max-width:650px){.wf-fields{grid-template-columns:1fr}}

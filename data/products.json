@@ -1,0 +1,9 @@
+{
+  "products": [
+    {"code": "DEMO-SALARY", "name": "稳薪信用贷", "customer_type": "受薪客户", "purposes": ["消费", "装修", "教育", "医疗"], "min_amount": 20000, "max_amount": 300000, "min_months": 6, "max_months": 36},
+    {"code": "DEMO-PRIME", "name": "优享信用贷", "customer_type": "受薪客户", "purposes": ["消费", "装修", "教育", "医疗"], "min_amount": 50000, "max_amount": 500000, "min_months": 12, "max_months": 36},
+    {"code": "DEMO-START", "name": "新客启航贷", "customer_type": "受薪客户", "purposes": ["消费", "装修", "教育"], "min_amount": 10000, "max_amount": 50000, "min_months": 6, "max_months": 12},
+    {"code": "DEMO-BIZ", "name": "小微经营贷", "customer_type": "经营客户", "purposes": ["经营周转", "采购", "备货"], "min_amount": 50000, "max_amount": 1000000, "min_months": 12, "max_months": 36},
+    {"code": "DEMO-FLEX", "name": "灵活消费贷", "customer_type": "受薪客户", "purposes": ["消费", "装修", "教育", "医疗"], "min_amount": 5000, "max_amount": 100000, "min_months": 3, "max_months": 12}
+  ]
+}

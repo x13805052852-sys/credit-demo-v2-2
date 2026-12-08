@@ -1,0 +1,148 @@
+<!doctype html>
+<!-- build: 20261012-ops2 | 前缀代理自适配 + 贷前 1005 + 贷中 1006 + 贷后 v8/v10 + 全局助手 + V12 中文细节（首页数据驱动/工作区中文/本地记录/导航抽屉/贷后知识库） -->
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>信贷 AI 助手</title>
+  <script>
+    if (location.protocol === 'file:') {
+      location.replace('http://127.0.0.1:8096/app/home');
+    }
+  </script>
+  <link rel="stylesheet" href="assets/frappe/dist/css/desk.bundle.HM76D7G7.css">
+  <link rel="stylesheet" href="assets/erpnext/dist/css/erpnext.bundle.I6EH7HAC.css">
+  <link rel="stylesheet" href="shell.css?v=20261012-ops2">
+  <link rel="stylesheet" href="modules.css">
+  <link rel="stylesheet" href="midloan.css?v=20260924-v3b">
+  <link rel="stylesheet" href="postloan.css?v=20260924-v3b">
+  <link rel="stylesheet" href="operational-product.css?v=20260926-v4d">
+  <link rel="stylesheet" href="workflow.css?v=20261007-midloan4">
+  <link rel="stylesheet" href="preloan.css?v=20261007-midloan4">
+  <link rel="stylesheet" href="midloan-v6.css?v=20261012-postloan1">
+  <link rel="stylesheet" href="midloan-refinement.css?v=20261012-postloan1">
+  <link rel="stylesheet" href="postloan-v8.css?v=20261012-postloan1">
+  <link rel="stylesheet" href="postloan-v10.css?v=20261012-postloan1">
+  <link rel="stylesheet" href="global-assistant.css?v=20261012-postloan1">
+  <link rel="stylesheet" href="midloan-form-shared.css?v=20261007-midloan4">
+  <link rel="stylesheet" href="demo-ui.css?v=20261021-settings2">
+  <link rel="stylesheet" href="unified-theme.css?v=20261017-v4">
+</head>
+<body>
+  <div id="boot-splash" style="position:fixed;left:0;right:0;top:0;bottom:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;background:#fff;z-index:99998;font:14px/1.6 -apple-system,BlinkMacSystemFont,'PingFang SC',sans-serif;color:#555;">
+    <div style="width:28px;height:28px;border:3px solid #ddd;border-top-color:#555;border-radius:50%;animation:bootspin 1s linear infinite"></div>
+    <div>正在加载信贷 AI 助手…</div>
+    <div style="font-size:11px;color:#aaa">build 20261012-search1 · 本行文字由纯 HTML 显示，不依赖 JS；若长期停留请截图反馈</div>
+    <noscript><div style="color:#b3261e">浏览器已禁用 JavaScript，无法加载本应用，请在 Safari 设置中启用 JavaScript 后刷新。</div></noscript>
+  </div>
+  <style>@keyframes bootspin{to{transform:rotate(360deg)}}</style>
+  <div id="app"></div>
+  <div id="toast" role="status"></div>
+  <script>
+  /* ES5 启动守卫：老内核 polyfill + 错误可视化（避免无提示白屏） */
+  (function () {
+    'use strict';
+    /* 前缀代理自适配：以 <base> 推导应用根（baseURI），对「直连 / 网关剥离前缀 / 网关保留前缀」
+       三种拓扑统一成立。禁止裸写根绝对路径，所有 fetch/pushState/路径判断必须经由以下助手 */
+    window.__ROOT__ = (function () {
+      try {
+        var p = new URL(document.baseURI).pathname;
+        return p.charAt(p.length - 1) === '/' ? p : p + '/';
+      } catch (e) { return '/'; }
+    })();
+    window.__API__ = function (p) { return window.__ROOT__ + String(p).replace(/^\/+/, ''); };
+    window.__ROUTE__ = window.__API__;
+    window.__PATH__ = function () {
+      var raw = decodeURI(location.pathname);
+      var root = window.__ROOT__;
+      if (root !== '/' && raw.indexOf(root) === 0) {
+        raw = raw.slice(root.length - 1);
+        if (raw.charAt(0) !== '/') raw = '/' + raw;
+      }
+      return raw;
+    };
+    function showFatal(msg) {
+      try {
+        var old = document.getElementById('compat-fatal');
+        if (old) old.parentNode.removeChild(old);
+        var bar = document.createElement('div');
+        bar.id = 'compat-fatal';
+        bar.style.cssText = 'position:fixed;left:0;right:0;top:0;z-index:99999;background:#b3261e;color:#fff;'
+          + 'padding:10px 14px;font:13px/1.6 monospace;white-space:pre-wrap;word-break:break-all;';
+        bar.textContent = '[页面脚本异常] ' + msg + '\n当前内核: ' + navigator.userAgent
+          + '\n建议使用 Chrome/Edge 90 以上内核浏览器打开；若仍出现，请复制以上信息反馈。';
+        (document.body || document.documentElement).appendChild(bar);
+      } catch (e) { /* ignore */ }
+    }
+    window.onerror = function (msg, src, line, col) {
+      showFatal(msg + ' @' + (src || '') + ':' + line + ':' + col);
+    };
+    window.addEventListener('unhandledrejection', function (ev) {
+      var r = ev && ev.reason; showFatal('Promise: ' + (r && (r.stack || r.message) || r));
+    });
+    /* polyfills */
+    if (!Array.prototype.at) {
+      Object.defineProperty(Array.prototype, 'at', { value: function (n) {
+        n = Math.trunc(n) || 0; if (n < 0) n += this.length;
+        return (n >= 0 && n < this.length) ? this[n] : undefined;
+      }, writable: true, configurable: true });
+    }
+    if (!String.prototype.replaceAll) {
+      String.prototype.replaceAll = function (a, b) {
+        if (Object.prototype.toString.call(a) === '[object RegExp]') {
+          if (!a.global) throw new TypeError('replaceAll 需要全局正则');
+          return this.replace(a, b);
+        }
+        return this.split(a).join(b);
+      };
+    }
+    if (!Object.hasOwn) Object.hasOwn = function (o, k) { return Object.prototype.hasOwnProperty.call(o, k); };
+    if (!Array.prototype.findLast) Object.defineProperty(Array.prototype, 'findLast', { value: function (fn, that) {
+      for (var i = this.length - 1; i >= 0; i--) if (fn.call(that, this[i], i, this)) return this[i];
+    }, writable: true, configurable: true });
+    if (!Array.prototype.findLastIndex) Object.defineProperty(Array.prototype, 'findLastIndex', { value: function (fn, that) {
+      for (var i = this.length - 1; i >= 0; i--) if (fn.call(that, this[i], i, this)) return i; return -1;
+    }, writable: true, configurable: true });
+    if (!window.structuredClone) window.structuredClone = function (v) { return JSON.parse(JSON.stringify(v)); };
+    /* 资源加载失败捕获：script/css 404、被网关拦截、MIME 拦截不会触发 window.onerror，
+       只会在捕获阶段报 error —— 这是「纯白且无红横幅」的头号嫌疑 */
+    window.__resErrors = [];
+    window.addEventListener('error', function (ev) {
+      var t = ev && ev.target;
+      if (t && (t.tagName === 'SCRIPT' || t.tagName === 'LINK')) {
+        var msg = '[' + t.tagName + ' 资源加载失败] ' + (t.src || t.href || '(无 URL)');
+        window.__resErrors.push(msg);
+        showFatal(msg + '\n脚本/样式文件未能送达，常见原因：部署版本未更新、网关/代理拦截或缓存。\n请先确认平台已重新部署并清除浏览器缓存后重试。');
+      }
+    }, true);
+    /* 启动看门狗：8 秒后仍在启动层且 #app 为空 → 页面未能启动，报出原因 */
+    setTimeout(function () {
+      try {
+        var splash = document.getElementById('boot-splash');
+        var app = document.getElementById('app');
+        if (splash && app && !app.childElementCount) {
+          showFatal('页面脚本在 8 秒内未完成启动'
+            + (window.__resErrors.length ? '\n检测到资源加载失败：\n' + window.__resErrors.join('\n') : '（未检测到资源加载失败，脚本可能被网关改写或缓存为旧版）')
+            + '\n请确认平台已重新部署并清除 Safari 网站数据后强刷。');
+        }
+      } catch (e) { /* ignore */ }
+    }, 8000);
+  })();
+  </script>
+  <script src="blocks.js?v=20261012-ops2"></script>
+  <script src="block-theme.js?v=20261017-v2"></script>
+  <script src="workspace-i18n.js?v=20261021-usage1"></script>
+  <script src="app.js?v=20261021-usage1"></script>
+  <script src="postloan-v8.js?v=20261019-nav2"></script>
+  <script src="postloan-v10.js?v=20261019-nav2"></script>
+  <script defer src="global-assistant.js?v=20261021-usage1"></script>
+  <script defer src="wa-assistant.js?v=20261017-theme1"></script>
+  <script src="workflow.js?v=20261012-ops2"></script>
+  <script src="preloan.js?v=20261012-ops2"></script>
+  <script src="midloan-v6.js?v=20261019-preview1"></script>
+  <script src="midloan-refinement.js?v=20261012-ops2"></script>
+  <script src="demo-ui.js?v=20261021-settings2"></script>
+</body>
+</html>
+
+
