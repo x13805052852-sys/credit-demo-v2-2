@@ -500,6 +500,7 @@ def main():
     parser = argparse.ArgumentParser(description="信贷 AI 助手纯前端演示版")
     parser.add_argument("--host", default=os.getenv("HOST", "0.0.0.0"))
     parser.add_argument("--port", type=int, default=int(os.getenv("PORT", "8096")))
+    parser.add_argument("--skip-warmup", action="store_true", help="Start serving before loading the demo models")
     args = parser.parse_args()
     host = args.host
     if host in ('0.0.0.0', '::', ''):
@@ -509,7 +510,8 @@ def main():
         DemoServer.address_family = socket.AF_INET
     server = DemoServer((host, args.port), DemoHandler)
     print(f"Credit AI demo: http://127.0.0.1:{args.port}/app/home (storage={STORE.mode})", flush=True)
-    warmup()
+    if not args.skip_warmup:
+        warmup()
     server.serve_forever()
 
 
